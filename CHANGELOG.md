@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Support upgrading development BitBox02 and BitBox02 Nova bootloaders to v1.2.4 before installing the latest firmware
 - Show a clear error and allow retrying when Bitsurance is unavailable
 - Lightning: validate Lightning addresses before saving
 
